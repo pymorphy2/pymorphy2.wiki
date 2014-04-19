@@ -2,6 +2,8 @@
 
 * https://github.com/summerisgone/pyphrasy - склонение фраз
 * https://github.com/Yuego/django-pymorphy2 - интеграция с django
+* https://github.com/vas3k/python-glr-parser - открытый аналог http://api.yandex.ru/tomita/, использующий pymorphy2 для морфологического анализа
 * https://github.com/anti-social/jmorphy2-solr-stemmer - Java порт + стеммер для Sorl
+* https://github.com/anti-social/jmorphy2 - более полный Java порт
 
 Если сделали проект, использующий или как-то иначе связанный с pymorphy2 - добавляйте сюда.
