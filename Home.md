@@ -1,5 +1,6 @@
 ## Ссылки
 
+* https://github.com/deNULL/Az.js - порт pymorphy2 на JavaScript, с дополнительными возможностями (исправление опечаток, токенизация)
 * https://github.com/summerisgone/pyphrasy - склонение фраз
 * https://github.com/Yuego/django-pymorphy2 - интеграция с django
 * https://github.com/vas3k/python-glr-parser - открытый аналог http://api.yandex.ru/tomita/, использующий pymorphy2 для морфологического анализа
