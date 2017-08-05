@@ -7,5 +7,6 @@
 * https://github.com/anti-social/jmorphy2-solr-stemmer - Java порт + стеммер для Sorl
 * https://github.com/anti-social/jmorphy2 - более полный Java порт
 * https://launchpad.net/~segooon/+archive/ubuntu/nlp/ - Ubuntu PPA
+* https://github.com/opennota/morph - неполный порт на Go.
 
 Если сделали проект, использующий или как-то иначе связанный с pymorphy2 - добавляйте сюда.
