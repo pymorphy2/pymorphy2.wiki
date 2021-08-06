@@ -10,4 +10,5 @@
 * https://gitlab.com/opennota/morph - неполный порт на Go.
 * https://github.com/SergeyShk/ruTS - извлечение текстовых статистик
 * https://github.com/DanATW/numberize - замена числительных в тексте на соответствующие числа.
+
 Если сделали проект, использующий или как-то иначе связанный с pymorphy2 - добавляйте сюда.
